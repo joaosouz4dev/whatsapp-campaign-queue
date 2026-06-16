@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-campaign-queue",
+  "version": "1.0.0",
+  "description": "Fila com rate limiter e priorizacao para disparos em massa no WhatsApp Cloud API.",
+  "type": "module",
+  "main": "src/demo.js",
+  "scripts": {
+    "start": "node src/demo.js",
+    "demo": "node src/demo.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "cloud-api",
+    "queue",
+    "rate-limiter",
+    "backpressure",
+    "token-bucket"
+  ],
+  "author": "João Victor Souza",
+  "license": "MIT"
+}
